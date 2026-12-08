@@ -1,0 +1,4 @@
+Name: Gull Watch
+Hook: You are the only person on a tiny island who can tell the gulls apart, and the gulls know it.
+Core loop: In the first 30 seconds, watch three gulls' flight patterns, match each one to the shiny thing it stole, and trade it back before the tide comes in.
+Why replay: Every tide brings a new flock with new flight patterns and new thefts, the island reshuffles its hiding spots, and each gull you befriend remembers you and returns with a rarer trinket.
